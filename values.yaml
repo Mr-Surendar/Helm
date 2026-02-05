@@ -1,0 +1,4 @@
+replicas: 3
+image: mrsurendar/portfolio:V1
+port: 5000
+
